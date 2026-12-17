@@ -352,3 +352,9 @@ html, body { overflow-x: clip; }
 
 .photo-frame img { object-position: 50% 25%; }
 .photo-frame.loaded span, .photo-frame:has(img) span { display: none; }
+
+/* booking-focused hero */
+.hero-proof { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 10px; font-size: 16px; font-weight: 500; color: var(--ink); max-width: 560px; }
+.hero-proof li { display: flex; gap: 10px; align-items: baseline; }
+.hero-proof li::before { content: ''; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--soft); transform: translateY(-1px); }
+.hero-note { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
