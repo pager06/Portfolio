@@ -1,0 +1,12 @@
+{
+  "extraKnownMarketplaces": {
+    "21st": { "source": { "source": "github", "repo": "21st-dev/claude-code-plugin" } },
+    "heydamir": { "source": { "source": "github", "repo": "heydamir/unslop" } },
+    "astryx": { "source": { "source": "github", "repo": "meta/astryx" } }
+  },
+  "enabledPlugins": {
+    "21st@21st": true,
+    "unslop@heydamir": true,
+    "astryx@astryx": true
+  }
+}
