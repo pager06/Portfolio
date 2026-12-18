@@ -1,5 +1,13 @@
 name = "portfolio"
 compatibility_date = "2026-12-01"
+# keep the old portfolio.thecontentedit.workers.dev link working
+workers_dev = true
+
+# thecontentedit.org (and www) open the portfolio
+routes = [
+  { pattern = "thecontentedit.org", custom_domain = true },
+  { pattern = "www.thecontentedit.org", custom_domain = true },
+]
 
 [assets]
 directory = "./"
