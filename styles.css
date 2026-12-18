@@ -190,6 +190,7 @@ a { color: inherit; }
 /* Nani and Lilo */
 .interns-photos { display: grid; grid-template-columns: 1fr 1.4fr; gap: 14px; margin-top: 18px; align-items: center; }
 .interns-photos figure { margin: 0; background: #fff; padding: 8px 8px 8px; border-radius: 6px; box-shadow: var(--shadow, 0 8px 24px rgba(0,0,0,.12)); }
-.interns-photos figure:first-child { transform: rotate(-2deg); }
-.interns-photos figure:last-child { transform: rotate(1.5deg); }
+.interns-photos figure:first-child { transform: rotate(-2deg); grid-row: span 2; }
+.interns-photos figure:nth-child(2) { transform: rotate(1.5deg); }
+.interns-photos figure:nth-child(3) { transform: rotate(-1deg); }
 .interns-photos img { display: block; width: 100%; height: auto; border-radius: 3px; }
