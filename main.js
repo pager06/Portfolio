@@ -1,3 +1,27 @@
+// Live numbers: Social Automation's current totals plus the saved Eromify + Renoise results
+// (those accounts are closed, so their numbers are fixed). If the fetch fails, the numbers in the page stay.
+const SAVED = { views: 234859 + 187359 + 28266, posts: 120 + 119 + 8 }; // Eromify IG + FB, Renoise IG (Meta Business Suite exports)
+const liveStats = fetch('https://social.thecontentedit.org/api/public/portfolio')
+  .then((r) => (r.ok ? r.json() : null))
+  .then((d) => {
+    if (!d) return;
+    const set = (key, text, count) => document.querySelectorAll(`[data-live="${key}"]`).forEach((el) => {
+      el.textContent = text;
+      if (count !== undefined && el.dataset.count) el.dataset.count = String(count);
+    });
+    const k = (n) => (n >= 10000 ? `${Math.floor(n / 1000)}K+` : n >= 1000 ? `${Math.floor(n / 100) / 10}K+` : `${n}`);
+    const views = SAVED.views + d.totals.views;
+    set('total-views', String(Math.floor(views / 1000)), Math.floor(views / 1000));
+    set('total-posts', String(SAVED.posts + d.totals.posts), SAVED.posts + d.totals.posts);
+    const juno = d.campaigns && d.campaigns.Juno;
+    if (juno) {
+      set('juno-views', k(juno.views));
+      set('juno-comments', juno.comments >= 20 ? `${Math.floor(juno.comments / 10) * 10}+` : String(juno.comments));
+      if (juno.top_tiktok_comments) set('juno-top-tiktok', String(juno.top_tiktok_comments));
+    }
+  })
+  .catch(() => {});
+
 // Load real videos/images into slots when the file exists; otherwise keep the styled placeholder.
 document.querySelectorAll('.video-slot[data-src], .photo-frame[data-src]').forEach((slot) => {
   const src = slot.dataset.src;

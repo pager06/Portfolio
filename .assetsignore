@@ -5,3 +5,7 @@
 wrangler.toml
 .assetsignore
 README.md
+.DS_Store
+worker.js
+Portfolio Hallmark version
+Portfolio backup before Hallmark

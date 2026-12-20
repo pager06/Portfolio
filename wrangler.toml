@@ -1,4 +1,5 @@
 name = "portfolio"
+main = "worker.js"
 compatibility_date = "2026-12-01"
 # keep the old portfolio.thecontentedit.workers.dev link working
 workers_dev = true
@@ -12,3 +13,6 @@ routes = [
 [assets]
 directory = "./"
 not_found_handling = "single-page-application"
+binding = "ASSETS"
+# videos go through worker.js so iPhones get the byte ranges they ask for
+run_worker_first = ["/videos/*"]
