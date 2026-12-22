@@ -1,7 +1,7 @@
 // Live numbers: Social Automation's current totals plus the saved Eromify + Renoise results
 // (those accounts are closed, so their numbers are fixed). If the fetch fails, the numbers in the page stay.
 const SAVED = { views: 234859 + 187359 + 28266, posts: 120 + 119 + 8 }; // Eromify IG + FB, Renoise IG (Meta Business Suite exports)
-const liveStats = fetch('https://social.thecontentedit.org/api/public/portfolio')
+const liveStats = fetch('https://postopia.thecontentedit.org/api/public/portfolio')
   .then((r) => (r.ok ? r.json() : null))
   .then((d) => {
     if (!d) return;
