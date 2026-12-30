@@ -2,9 +2,13 @@
 // which iPhone Safari needs before it will play a video.
 export default {
   async fetch(request, env) {
+    const url = new URL(request.url);
+    // one address for Google: www and the old workers.dev link forward to thecontentedit.org
+    if (url.hostname === 'www.thecontentedit.org' || url.hostname.endsWith('.workers.dev')) {
+      return Response.redirect(`https://thecontentedit.org${url.pathname}${url.search}`, 301);
+    }
     const res = await env.ASSETS.fetch(request);
     const range = request.headers.get('Range');
-    const url = new URL(request.url);
     if (!range || res.status !== 200 || !url.pathname.startsWith('/videos/')) return res;
 
     const m = /^bytes=(\d*)-(\d*)$/.exec(range.trim());

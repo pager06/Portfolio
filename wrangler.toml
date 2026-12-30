@@ -12,7 +12,8 @@ routes = [
 
 [assets]
 directory = "./"
-not_found_handling = "single-page-application"
+not_found_handling = "404-page"
 binding = "ASSETS"
-# videos go through worker.js so iPhones get the byte ranges they ask for
-run_worker_first = ["/videos/*"]
+# everything goes through worker.js: www and workers.dev forward to thecontentedit.org,
+# and videos get the byte ranges iPhones ask for
+run_worker_first = true
