@@ -65,12 +65,3 @@ const countIO = new IntersectionObserver((entries) => entries.forEach((e) => {
   countIO.unobserve(el);
 }), { threshold: 0.6 });
 counters.forEach((c) => countIO.observe(c));
-
-// Reveal sections on scroll
-const revealIO = new IntersectionObserver((entries) => entries.forEach((e) => {
-  if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); }
-}), { threshold: 0.12 });
-document.querySelectorAll('.section-head, .case, .work-grid figure, .rate-card, .about > *').forEach((el) => {
-  el.classList.add('reveal');
-  revealIO.observe(el);
-});
