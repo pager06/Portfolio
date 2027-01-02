@@ -71,7 +71,7 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const revealIO = new IntersectionObserver((entries) => entries.forEach((e) => {
     if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); }
   }), { threshold: 0.12 });
-  document.querySelectorAll('.folio, .case, .case-mini, .now-item, .work-grid figure, .rate-list, .offer, .about > *, .access > *').forEach((el) => {
+  document.querySelectorAll('.folio, .case, .case-mini, .now-item, .rate-list, .offer, .about > *, .access > *').forEach((el) => {
     el.classList.add('reveal');
     revealIO.observe(el);
   });
