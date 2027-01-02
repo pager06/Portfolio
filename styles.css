@@ -99,7 +99,7 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) { .marquee { animation: none; flex-wrap: wrap; width: auto; justify-content: center; } }
 
 /* now creating */
-.now { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; margin-top: 10px; }
+.now { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 10px; }
 .now-card { background: var(--surface); border: 2px solid var(--ink); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); transition: transform .15s, box-shadow .15s; }
 .now-card:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--accent); }
 .now-card h3 { margin-bottom: 8px; font-size: clamp(24px, 2.1vw, 30px); overflow-wrap: anywhere; }
@@ -190,6 +190,7 @@ a { color: inherit; }
   .case-media { max-width: 300px; width: 100%; margin: 0 auto; }
   .kpis { grid-template-columns: repeat(2, 1fr); }
   .now { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .now-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .work-grid, .rate-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-photo { max-width: 340px; }
   .section { padding: 80px 16px; }
