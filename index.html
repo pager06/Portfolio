@@ -15,11 +15,14 @@
   <meta property="og:description" content="490K+ views. Real-life UGC for apps, AI tools and products." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..500&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..500;1,6..96,400..500&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="flower" viewBox="0 0 120 120"><g transform="translate(60 60)"><ellipse class="pa" rx="17" ry="36" cy="-30"/><ellipse class="pb" rx="17" ry="36" cy="-30" transform="rotate(45)"/><ellipse class="pa" rx="17" ry="36" cy="-30" transform="rotate(90)"/><ellipse class="pb" rx="17" ry="36" cy="-30" transform="rotate(135)"/><ellipse class="pa" rx="17" ry="36" cy="-30" transform="rotate(180)"/><ellipse class="pb" rx="17" ry="36" cy="-30" transform="rotate(225)"/><ellipse class="pa" rx="17" ry="36" cy="-30" transform="rotate(270)"/><ellipse class="pb" rx="17" ry="36" cy="-30" transform="rotate(315)"/><circle class="pc" r="13"/><circle class="pd" r="6"/></g></symbol>
+  </svg>
   <header class="nav">
     <div class="nav-inner">
       <a class="brand" href="#top" aria-label="The Content Edit, back to top">The Content Edit</a>
@@ -38,7 +41,7 @@
       <!-- HERO -->
       <section class="hero wrap">
         <div class="hero-text">
-          <h1>Hi, I’m Paige.</h1>
+          <h1>Hi, I’m <mark>Paige.<svg class="crown" viewBox="0 0 120 80" aria-hidden="true"><path d="M8 70 L14 18 L40 46 L60 8 L80 46 L106 18 L112 70 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M10 62 Q60 54 110 62" fill="none" stroke="currentColor" stroke-width="3"/></svg></mark></h1>
           <p class="lead">I’m the creator behind The Content Edit. I create content for apps, AI tools, and products.</p>
           <ul class="hero-proof">
             <li>Paid collabs with faceless.video, CutAI, Juno, Pickle and more</li>
@@ -51,15 +54,17 @@
           </div>
         </div>
         <div class="hero-media">
-          <figure class="reel">
+          <figure class="reel tilt-left">
             <div class="video-slot" data-src="videos/hero-faceless.mp4" style="background-image:url(videos/hero-faceless.jpg)"></div>
             <figcaption>faceless.video</figcaption>
           </figure>
-          <figure class="reel reel-low">
+          <figure class="reel reel-low tilt-right">
             <div class="video-slot" data-src="videos/hero-juno.mp4" style="background-image:url(videos/hero-juno.jpg)"></div>
             <figcaption>Juno</figcaption>
           </figure>
-          <p class="hero-badge"><b>490K+</b> views and counting</p>
+          <p class="sticker"><b>490K+</b><small>views and counting</small></p>
+          <svg class="flower f-hero1" aria-hidden="true"><use href="#flower"/></svg>
+          <svg class="flower f-hero2" aria-hidden="true"><use href="#flower"/></svg>
         </div>
       </section>
 
@@ -132,7 +137,7 @@
     <!-- ABOUT ME -->
     <section id="about" class="band blush">
       <div class="wrap about">
-        <div class="about-photo"><img src="images/paige.jpg" width="900" height="1080" alt="Paige smiling, with long blonde wavy hair" loading="lazy" /></div>
+        <div class="about-photo"><svg class="flower f-about" aria-hidden="true"><use href="#flower"/></svg><img src="images/paige.jpg" width="900" height="1080" alt="Paige smiling, with long blonde wavy hair" loading="lazy" /></div>
         <div class="about-text">
           <p class="folio-label">About me</p>
           <h2>Real experiences, turned into content people want to watch.</h2>
@@ -152,11 +157,12 @@
     </section>
 
     <!-- BRANDS -->
-    <section class="band milk brands" aria-labelledby="brands-title">
-      <div class="wrap folio">
-        <h2 id="brands-title" class="folio-label">Brands I’ve created for</h2>
-        <ul class="brand-list folio-body">
+    <section class="brands" aria-labelledby="brands-title">
+      <h2 id="brands-title" class="visually-hidden">Brands I’ve created for</h2>
+      <div class="ribbon">
+        <ul class="marquee">
           <li>faceless.video</li><li>Juno</li><li>CutAI</li><li>HeyGen</li><li>Replit</li><li>OpenArt</li><li>Polsia</li><li>Pickle</li><li>Renoise</li><li>Eromify</li>
+          <li aria-hidden="true">faceless.video</li><li aria-hidden="true">Juno</li><li aria-hidden="true">CutAI</li><li aria-hidden="true">HeyGen</li><li aria-hidden="true">Replit</li><li aria-hidden="true">OpenArt</li><li aria-hidden="true">Polsia</li><li aria-hidden="true">Pickle</li><li aria-hidden="true">Renoise</li><li aria-hidden="true">Eromify</li>
         </ul>
       </div>
     </section>
@@ -178,7 +184,7 @@
           <div class="now-item"><p class="status">Just started</p><h3>HeyGen</h3><p>New accounts for an AI video platform, launching across all four platforms.</p></div>
         </div>
 
-        <article class="case">
+        <article class="case tilt-l">
           <div class="case-media">
             <div class="video-slot" data-src="videos/juno-hard.mp4" style="background-image:url(videos/juno-hard.jpg)"><span class="slot-label">Tap for sound</span></div>
           </div>
@@ -197,7 +203,7 @@
           </div>
         </article>
 
-        <article class="case flip">
+        <article class="case flip tilt-r">
           <div class="case-media">
             <div class="video-slot" data-src="videos/eromify.mp4" style="background-image:url(videos/eromify.jpg)"><span class="slot-label">Top reel, 88K views</span></div>
           </div>
@@ -217,7 +223,7 @@
           </div>
         </article>
 
-        <article class="case">
+        <article class="case tilt-l">
           <div class="case-media">
             <div class="video-slot" data-src="videos/renoise.mp4" style="background-image:url(videos/renoise.jpg)"><span class="slot-label">Sponsored</span></div>
           </div>
@@ -290,6 +296,7 @@
     <!-- CONTACT -->
     <section id="contact" class="contact">
       <div class="wrap contact-inner">
+        <svg class="flower f-contact" aria-hidden="true"><use href="#flower"/></svg>
         <h2>Let’s make something people stop for.</h2>
         <p class="contact-note">Email me your product, what you need and your timeline, and I’ll send back a quote.</p>
         <a class="btn btn-big" href="mailto:thecontenteditugcmtc@gmail.com?subject=UGC%20collab%20inquiry&amp;body=Brand%2Fproduct%3A%0AGifted%2C%20paid%20UGC%20or%20long-term%3A%0AWhat%20you%20need%20(how%20many%20videos%2C%20length)%3A%0ATimeline%3A">Email me</a>

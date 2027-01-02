@@ -65,3 +65,14 @@ const countIO = new IntersectionObserver((entries) => entries.forEach((e) => {
   countIO.unobserve(el);
 }), { threshold: 0.6 });
 counters.forEach((c) => countIO.observe(c));
+
+// Reveal sections on scroll (content stays visible if this script never runs)
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const revealIO = new IntersectionObserver((entries) => entries.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); }
+  }), { threshold: 0.12 });
+  document.querySelectorAll('.folio, .case, .case-mini, .now-item, .work-grid figure, .rate-list, .offer, .about > *, .access > *').forEach((el) => {
+    el.classList.add('reveal');
+    revealIO.observe(el);
+  });
+}
